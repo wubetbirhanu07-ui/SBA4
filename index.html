@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Task Manager</title>
+<link rel="stylesheet" href="style.css">
+<script src="script.js" defer></script>
+</head>
+<body>
+
+<h1>Task Management System</h1>
+
+<div class="task-form">
+  <input type="text" id="taskName" placeholder="Task Name">
+  <input type="text" id="taskCategory" placeholder="Category">
+  <input type="date" id="taskDeadline">
+  
+  <select id="taskStatus">
+    <option value="In Progress">In Progress</option>
+    <option value="Completed">Completed</option>
+  </select>
+
+  <button type="button" id="addTaskBtn">Add Task</button>
+</div>
+
+<div class="filters">
+  <select id="filterStatus">
+    <option value="All">All Status</option>
+    <option value="In Progress">In Progress</option>
+    <option value="Completed">Completed</option>
+    <option value="Overdue">Overdue</option>
+  </select>
+
+  <input type="text" id="filterCategory" placeholder="Filter by Category">
+</div>
+
+<table>
+  <thead>
+    <tr>
+      <th>Task</th>
+      <th>Category</th>
+      <th>Deadline</th>
+      <th>Status</th>
+      <th>Update</th>
+    </tr>
+  </thead>
+  <tbody id="taskList"></tbody>
+</table>
+</body>
+</html>
